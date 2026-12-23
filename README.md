@@ -1,3 +1,3 @@
 # gh-badges
 
-Pull Shark Gold PR #595
+Pull Shark Gold PR #596
