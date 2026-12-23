@@ -1,2 +1,3 @@
 # gh-badges
-Sandbox repository for GitHub profile achievements
+
+Achievement PR #1
